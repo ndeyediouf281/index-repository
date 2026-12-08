@@ -1,0 +1,56 @@
+:root{--bg:#faf6ee;--surface:#fff;--ink:#14110d;--muted:#6b6258;--gold:#a8812f;--gold-soft:#d9b866;--line:#e6dccb;--hero:#14110d;box-sizing:border-box}
+@media (prefers-color-scheme:dark){:root{--bg:#0f0d0a;--surface:#1a1612;--ink:#f3ead7;--muted:#a69a88;--gold:#d9b866;--line:#2e2820;--hero:#070605}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Jost,system-ui,sans-serif;line-height:1.6}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;line-height:1.1;margin:0}
+button,input,select,textarea{font:inherit}button{cursor:pointer}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.demo{background:var(--gold-soft);color:#14110d;text-align:center;font-size:.85rem;padding:.4rem 1rem}
+header{position:sticky;top:0;z-index:20;background:var(--hero);color:#f6ecd6;display:flex;align-items:center;justify-content:space-between;padding:.9rem 5vw}
+.logo{font-family:"Cormorant Garamond",serif;font-size:1.6rem;font-weight:700}.logo span{color:var(--gold-soft)}
+.cartbtn{background:transparent;border:1px solid var(--gold-soft);color:#f6ecd6;padding:.5rem 1rem;border-radius:999px}
+.cartbtn b{background:var(--gold-soft);color:#14110d;border-radius:999px;padding:0 .5rem;margin-left:.4rem}
+.hero{background:var(--hero);color:#f6ecd6;padding:clamp(3rem,9vw,7rem) 5vw;position:relative;overflow:hidden}
+.wax{position:absolute;inset:0 0 0 auto;width:min(46%,520px);background:radial-gradient(circle,var(--gold-soft) 0 9%,transparent 10%),radial-gradient(circle,transparent 0 22%,var(--gold) 23% 27%,transparent 28%),radial-gradient(circle,transparent 0 40%,var(--gold-soft) 41% 43%,transparent 44%);background-size:90px 90px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 60%);mask-image:linear-gradient(90deg,transparent,#000 60%)}
+.hero>div{position:relative;max-width:34rem}.hero h1{font-size:clamp(2.6rem,7vw,5rem)}
+.hero p{color:#d8ccb4;font-size:1.1rem;margin:1.2rem 0 2rem}
+.btn{background:var(--gold-soft);color:#14110d;border:0;padding:.8rem 1.5rem;border-radius:999px;font-weight:500;text-decoration:none;display:inline-block;text-align:center}
+.btn.dark{background:var(--ink);color:var(--bg)}.btn.sm{padding:.35rem .9rem;font-size:.85rem}
+section{padding:3rem 5vw}section h2{font-size:2.2rem;margin-bottom:1rem}
+.filters{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.5rem}
+.filters button{background:transparent;color:var(--ink);border:1px solid var(--line);padding:.45rem 1.1rem;border-radius:999px}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:1.4rem}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:6px;overflow:hidden;display:flex;flex-direction:column}
+.pic{aspect-ratio:4/5;display:grid;place-items:center;font:600 5rem "Cormorant Garamond",serif;color:rgba(255,255,255,.85);width:100%;object-fit:cover}
+.card .in{padding:1rem;display:flex;flex-direction:column;gap:.35rem;flex:1}.card h3{font-size:1.35rem}
+.card p{margin:0;color:var(--muted);font-size:.9rem}.price{color:var(--gold);font-weight:500}
+.sizes{display:flex;gap:.3rem;margin:.3rem 0 .6rem}
+.sizes button{width:2.1rem;height:2.1rem;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:50%;font-size:.8rem}
+.sizes button[aria-pressed=true]{background:var(--gold);color:#14110d;border-color:var(--gold)}
+.card .btn{margin-top:auto}.out{color:#c0392b;font-size:.9rem}
+.band{background:var(--surface);border-block:1px solid var(--line);display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:1.5rem}
+.band h3{font-size:1.4rem}.band p{margin:.3rem 0 0;color:var(--muted)}
+footer{background:var(--hero);color:#cbbfa6;padding:2.5rem 5vw;font-size:.9rem}footer a{color:var(--gold-soft)}
+.wa{position:fixed;right:1rem;bottom:1rem;background:#25a244;color:#fff;text-decoration:none;padding:.7rem 1.1rem;border-radius:999px;z-index:15}
+aside{position:fixed;top:0;right:0;height:100%;width:min(420px,100%);background:var(--surface);z-index:40;transform:translateX(100%);transition:transform .3s;padding:1.2rem;overflow-y:auto}
+aside.open{transform:none}.ov{position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:30;display:none}.ov.open{display:block}
+.row{display:flex;justify-content:space-between;gap:.5rem;padding:.6rem 0;border-bottom:1px solid var(--line)}.row small{color:var(--muted)}
+.qty button{width:1.7rem;height:1.7rem;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:50%}
+.total{display:flex;justify-content:space-between;font:600 1.4rem "Cormorant Garamond",serif;margin:1rem 0}
+input,select,textarea{width:100%;padding:.65rem;margin-bottom:.6rem;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink)}
+.pay{display:grid;gap:.5rem;margin:.5rem 0 1rem}
+.pay label{border:1px solid var(--line);border-radius:6px;padding:.7rem;display:flex;gap:.6rem;align-items:center;cursor:pointer}
+.pay input{width:auto;margin:0}.pay label:has(input:checked){border-color:var(--gold)}
+.close{float:right;background:none;border:0;color:var(--ink);font-size:1.6rem}
+.err{color:#c0392b;font-size:.9rem;min-height:1.2rem}.ok{text-align:center;padding:2rem 0}
+/* admin */
+.wrap{max-width:1000px;margin:0 auto;padding:1.5rem 5vw}
+.tabs{display:flex;gap:.5rem;margin:1rem 0}.tabs button{padding:.5rem 1.2rem;border:1px solid var(--line);background:transparent;color:var(--ink);border-radius:999px}
+.tabs button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:1rem;margin-bottom:1rem}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:.6rem}
+.tbl{width:100%;border-collapse:collapse;font-size:.92rem}.tbl td,.tbl th{padding:.5rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.tbl-wrap{overflow-x:auto}.msg{padding:.5rem 0;color:var(--gold)}
+@media (prefers-reduced-motion:reduce){aside{transition:none}}
+@media (max-width:560px){.two{grid-template-columns:1fr}}
