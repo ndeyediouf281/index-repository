@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mme Sarr Fashion</title>
+<meta name="description" content="Mme Sarr Fashion : robes, ensembles et accessoires. Livraison au Sénégal, paiement Wave, Orange Money ou à la livraison.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2714%27 fill=%27%2314110d%27/%3E%3Ctext x=%2732%27 y=%2742%27 font-family=%27Georgia,serif%27 font-size=%2730%27 font-weight=%27700%27 text-anchor=%27middle%27 fill=%27%23d9b866%27%3EMS%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<div class="demo" id="demo" hidden>Maquette de démonstration : produits d’exemple, aucun vrai paiement.</div>
+<header><a class="logo" href="#" aria-label="Mme Sarr Fashion, accueil"><svg width='38' height='38' viewBox='0 0 200 200' aria-hidden='true'><rect width='200' height='200' rx='40' fill='#14110d' stroke='#d9b866' stroke-width='6'/><text x='100' y='128' font-family='Georgia,serif' font-size='84' font-weight='700' text-anchor='middle' fill='#d9b866'>MS</text></svg><span>Mme Sarr <span>Fashion</span></span></a>
+<button class="cartbtn" id="openCart">Panier<b id="count">0</b></button></header>
+<div class="hero"><div class="wax" aria-hidden="true"></div><div>
+<h1>L’élégance sénégalaise, livrée chez vous</h1>
+<p>Robes, ensembles et accessoires cousus avec soin. Payez par Wave, Orange Money ou à la livraison.</p>
+<a class="btn" href="#catalogue">Voir la collection</a></div></div>
+<section id="catalogue"><h2>La collection</h2><div class="filters" id="filters"></div><div class="grid" id="grid"></div></section>
+<section class="band"><div><h3>Paiement mobile</h3><p>Wave, Orange Money ou espèces à la livraison.</p></div>
+<div><h3>Livraison partout</h3><p>Dakar, Ziguinchor et les autres villes du Sénégal.</p></div>
+<div><h3>Sur mesure</h3><p>Une retouche ou une taille spéciale ? Écrivez-nous sur WhatsApp.</p></div></section>
+<section id="apropos" class="about"><div>
+<h2>L’élégance, à votre mesure</h2>
+<!-- Texte à personnaliser avec l’histoire de la boutique -->
+<p>Mme Sarr Fashion habille les femmes qui aiment les belles étoffes et les coupes soignées. Chaque tenue mêle l’esprit de la tradition sénégalaise à une allure moderne, pour les grandes occasions comme pour tous les jours.</p>
+<p>Une taille particulière, une retouche, une tenue à imaginer ensemble ? Écrivez-nous sur WhatsApp, nous serons ravis de vous conseiller.</p></div>
+<ul class="vals"><li><h3>Des étoffes choisies</h3><p>Wax, bazin et tissus de qualité pour des pièces qui durent.</p></li><li><h3>Un travail soigné</h3><p>Des finitions précises, de la coupe à la dernière couture.</p></li><li><h3>À votre taille</h3><p>Du S au XL, avec des retouches et du sur-mesure sur demande.</p></li></ul></section>
+<footer><strong>Mme Sarr Fashion</strong><br>Commandes et retouches : <a id="waf" href="#">WhatsApp</a><br>Livraison, retours et conditions : à définir avec la boutique.<br><a href="admin.html">Espace admin</a></footer>
+<a class="wa" id="wa" href="#" target="_blank" rel="noopener">WhatsApp</a>
+<dialog id="dlg" aria-label="Détail du produit"></dialog>
+<div class="ov" id="ov"></div>
+<aside id="cart"><button class="close" id="closeCart" aria-label="Fermer">×</button><div id="cartBody"></div></aside>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.0/dist/umd/supabase.min.js"></script>
+<script src="js/config.js"></script>
+<script src="js/app.js"></script>
+</body></html>
