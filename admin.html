@@ -15,7 +15,7 @@
 <div class="box"><h3>Ajouter ou modifier un produit</h3><br><input type="hidden" id="pid">
 <div class="two"><input id="pn" placeholder="Nom"><input id="pc" placeholder="Catégorie (Robes, Ensembles…)"></div>
 <div class="two"><input id="pp" type="number" min="0" placeholder="Prix en FCFA"><input id="ps" type="number" min="0" placeholder="Stock"></div>
-<input id="pi" placeholder="Lien de la photo (https://…)"><textarea id="pd" rows="2" placeholder="Description courte"></textarea>
+<label for="pf">Photos du produit (une ou plusieurs)</label><input id="pf" type="file" accept="image/*" multiple><div id="pv" style="display:grid;grid-template-columns:repeat(auto-fill,minmax(90px,1fr));gap:.5rem;margin-bottom:.6rem"></div><input id="pi" placeholder="Ou collez le lien d’une photo (https://…)"><textarea id="pd" rows="2" placeholder="Description courte"></textarea>
 <button class="btn dark" id="save">Enregistrer</button> <button class="btn sm" id="reset">Vider</button><div class="msg" id="pm"></div></div>
 <div class="box"><h3>Importer un fichier CSV</h3><p style="color:var(--muted)">Colonnes : nom;categorie;prix;stock;image;description</p>
 <input type="file" id="csv" accept=".csv,text/csv"><button class="btn sm" id="tpl">Télécharger le modèle</button><div class="msg" id="cm"></div></div>
